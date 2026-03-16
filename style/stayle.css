@@ -1,0 +1,120 @@
+#page-on{
+    color:  rgb(200 170 110);
+    background-color: #222020;
+    opacity: 0.8;
+  }
+  .navigationBar {
+    width: 98%;
+    display: flex;
+    background-color: #111;
+    justify-content: space-between; 
+    align-items: center;  
+    list-style: none;
+    position:relative; 
+   padding: 11px 15px;
+   color: #f9f9f9;
+  
+  }
+  
+  .pages{
+    display: flex;
+  }
+  .pages li {
+    padding-left: 30px;
+  }
+  .pages  li a{
+    display: inline-block;
+    text-decoration: none;
+    color: #f9f9f9;
+    text-align: center;
+    transition: 0.15s ease-in-out;
+    /* position: relative; */
+  }
+  .pages a:hover {
+    opacity: 0.8;
+    background-color: rgb(37, 37, 58);
+    color: rgb(241, 242, 208);
+  }
+  
+  .open-menu , .close-menu {
+    position: absolute;
+    color: var(--color1);
+    cursor: pointer;
+    font-size: 1.5rem;
+    display: none;
+  }
+  .open-menu {
+    right: 20px;
+  }
+  .close-menu {
+    top: 20px;
+    right: 20px;
+  }
+  
+  
+  
+  #check {display: none;}
+  
+  .open-menu , .close-menu {display: none;}
+  
+  @media(max-width: 450px){
+    .open-menu , .close-menu {display: block;}
+  
+    .pages {
+       z-index: 9999;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 30%;
+        height: 100vh;
+        position: fixed;
+        top: 0;
+        background-color: #111;
+        transition: all 0.2s ease-in-out;
+        right: -100%;
+    }
+  
+    .pages li {margin-top: 40px;}
+  
+  
+    /* the CSS rule you provided will apply the right: 0; style to elements with the class .menu that are siblings appearing after the #check:checked element when it is in a checked state.  */
+    #check:checked ~ .pages {
+        right: 0;
+    }
+  }
+  
+  
+  .song{
+    position: fixed;
+    right: 3%;
+    bottom: 3%;
+    z-index: 999;
+  }
+  .song button{
+    background-color:rgba(0, 0, 0, 0); 
+    color:rgb(200 170 110);
+    border-radius: 100%;
+  }
+
+  
+
+
+
+  
+#line{
+    
+    margin: 0;
+    margin-left: 5%;
+    border: 2px solid rgb(200 170 110);
+    width: 90%;
+    
+  }
+  .footer{
+    display: flex;
+    flex-basis: 100%;
+    background-color: black;
+    color: #f5f5f5;
+    margin: 0;
+    justify-content: center;
+  }
+  

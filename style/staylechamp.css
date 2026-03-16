@@ -1,0 +1,148 @@
+body {
+  background-color: #111; 
+}
+.background{
+  position: fixed;
+  z-index: -1;
+  opacity:0.8 ;
+  width: 100%;
+  height: 120%;
+  margin:0;
+
+}
+
+
+
+
+.changetables {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+
+}
+
+.Buttonscounter,.Buttonstatus{
+    background-color: rgba(21, 21, 21, 0.7);
+  color: #d6be8e; 
+  padding: 10px 20px; 
+  border: none; 
+  
+  border-radius: 5px; 
+  font-size: 16px; 
+}
+
+.Buttonstatus:hover,
+.Buttonscounter:hover {
+  background-color: #64647f;
+  color: #ffffff;
+}
+
+
+.champ-info{
+height: 560px;
+}
+.champ-info img{ 
+  opacity: 0.8;
+  margin-left: 230px;
+  margin-top: 49px;
+}
+.champ-info h1{
+display: inline-block;
+position: relative;
+bottom:190px;
+color: #f0e6d2;
+}
+.champ-info a{
+  display: inline-block;
+position: relative;
+box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;;
+bottom: 300px;
+padding: 57px 150px;
+margin: 150px;
+color: #f0e6d2;    
+text-decoration: none;
+background-color: rgba(0,0,0,0.3);
+}
+
+
+
+.status{
+  display: inline-block;
+  margin-bottom: 50px;
+  width: 100%;
+  height: 550px;
+  text-align: center;
+}
+.status table{
+  width: 100%;
+  height: 100%;
+  background-color: #111;
+  opacity: 0.9; 
+  border: solid #d6be8e;
+}
+.tables td,
+.tables tr {
+  border-color: #d6be8e;
+  border: groove #d6be8e;
+}
+.status hr{
+  width: 60%;
+  border: 2px solid rgb(200 170 110);
+}
+.word{
+  color: #d6be8e;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.number{
+  color: #f5f5f5;
+}
+
+.counter{
+  display: none;
+  border-style:hidden;
+  margin-bottom: 50px;
+  width: 100%;
+  height: 550px;
+  text-align: center;
+}
+.counter table{
+  width: 100%;
+  height: 100%;
+  background-color: #111;
+  opacity: 0.9; 
+  border: solid #d6be8e;
+}
+.counter td{
+  height: 60px;
+  color: #d6be8e;
+
+  
+}
+.pic{
+ 
+  margin: 0;
+  padding: 0;
+}
+
+
+
+
+
+
+
+
+#line{
+  border: 2px solid rgb(200 170 110);
+  width: 90%;
+}
+footer{
+  width: 100%;
+  background-color: black;
+  color: #f5f5f5;
+  margin-bottom: 0;
+  bottom: 0;
+}
+footer p{
+  margin-bottom: 0;
+  padding-bottom: 1%;
+}

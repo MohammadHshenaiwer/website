@@ -1,0 +1,148 @@
+body{
+  background-color: #111;
+}
+main{
+  padding-top:5% ;
+}
+
+.carousel-inner{
+  position: relative;
+  opacity: 1;
+  width: 70%;
+  height: 50%;
+  margin: auto;
+}
+
+.slidenumber{
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 25%;
+  width: auto;
+  padding: 16px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.3s ease;
+  user-select: none;
+}
+/* Position the "next button" to the right */
+.next {
+  right: 0;
+}
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+
+
+#myVideo{
+  opacity: 0,6;
+  position:fixed ;
+  width: 160%;
+  height: 100%;
+  padding: 0;
+  margin: 0;
+  z-index: -1;
+ }
+ #myVideo1{
+  opacity: 0.6;
+   position:fixed ;
+   height: 100%;
+   padding: 0;
+   margin: 0;
+   z-index: -1;
+  }
+
+
+
+
+
+.about{
+  color: #f9f9f9;
+  display: flex;
+  flex-wrap: wrap;
+  
+}
+.about h1{
+  text-align: center;
+  flex: 1 0 100%;;
+}
+.about h4{
+  display: inline-block;
+  text-align: center;
+}
+.boxes{
+  display: flex;
+  flex-wrap: nowrap;
+  flex :1 0 90%
+}
+.leaugeoflegands{
+  text-align: center;
+  margin: 3px;
+  flex: 1 0 30%;
+  border:solid rgb(200 170 110);
+  background-color: #222020;
+}
+.lol{
+  text-align: center;
+  margin: 3px;
+  flex: 1 0 30%;
+  border:solid rgb(200 170 110);
+  background-color: #222020;
+}
+.me{
+  text-align: center;
+  margin: 3px;
+  flex: 1 0 30%;
+  border:solid rgb(200 170 110);
+  background-color: #222020;
+}
+
+
+@media(max-width: 800px){
+.boxes{
+  flex-direction:column;  
+  font-size: 8px;
+}
+}
+
+
+.toggle-slider {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 1000;
+}
+
+#toggleSliderButton {
+  padding: 10px 20px;
+  text-align: center;
+  display: inline-block;
+  font-size: 5px;
+  margin: 4px 2px;
+  cursor: pointer;
+  background-color:rgba(0, 0, 0, 0); 
+  color:rgb(200 170 110);
+  border-radius: 100%;
+}
+
+
+#myCarousel {
+  opacity: 1; 
+}
+
+
+
+
+
+
+
